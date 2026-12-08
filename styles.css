@@ -207,6 +207,27 @@ section {
   font-size: 1.1rem;
 }
 
+.headshot-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.headshot {
+  display: block;
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+.headshot-row > div,
+.headshot-row > .about-text {
+  flex: 1 1 320px;
+}
+
 /* Cards, grids, and buttons */
 
 .card {
